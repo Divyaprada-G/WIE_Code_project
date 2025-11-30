@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dish Interaction Analyzer - DietRx Guard</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: '#10B981',
+            "background-light": "#F3F4F6",
+            "background-dark": "#0D1117",
+            "surface-light": "#FFFFFF",
+            "surface-dark": "#161B22",
+            "border-light": "#E5E7EB",
+            "border-dark": "#30363D",
+          },
+          fontFamily: {
+            display: ["Poppins", "sans-serif"],
+          },
+          borderRadius: {
+            DEFAULT: "0.75rem",
+          },
+        },
+      },
+    };
+  </script>
+<style>
+    body {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    .glassmorphism {
+      background: rgba(22, 27, 34, 0.6);backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(48, 54, 61, 0.5);}
+    .dark .glassmorphism {
+      background: rgba(22, 27, 34, 0.6);
+      border: 1px solid rgba(48, 54, 61, 0.5);
+    }
+    .light .glassmorphism {
+      background: rgba(255, 255, 255, 0.6);border: 1px solid rgba(229, 231, 235, 0.5);}
+    .icon-active {
+      background-color: #10B981;
+      color: #FFFFFF;
+    }
+    .icon-inactive {
+      color: #9CA3AF;
+    }
+    .icon-inactive:hover {
+      color: #E5E7EB;
+    }
+    .light .icon-inactive {
+      color: #6B7280;
+    }
+    .light .icon-inactive:hover {
+      color: #111827;
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-300 dark:text-gray-300">
+<div class="flex h-screen">
+<aside class="w-20 bg-surface-light dark:bg-surface-dark flex flex-col items-center justify-between p-4 border-r border-border-light dark:border-border-dark">
+<div class="flex flex-col items-center space-y-8">
+<div class="p-2.5 rounded-lg bg-primary">
+<span class="material-icons-outlined text-white">shield</span>
+</div>
+<nav class="flex flex-col items-center space-y-6">
+<a class="p-3 rounded-lg icon-inactive" href="#">
+<span class="material-icons-outlined">dashboard</span>
+</a>
+<a class="p-3 rounded-lg icon-active" href="#">
+<span class="material-icons-outlined">restaurant_menu</span>
+</a>
+<a class="p-3 rounded-lg icon-inactive" href="#">
+<span class="material-icons-outlined">link</span>
+</a>
+<a class="p-3 rounded-lg icon-inactive" href="#">
+<span class="material-icons-outlined">history</span>
+</a>
+</nav>
+</div>
+<div class="flex flex-col items-center space-y-6">
+<a class="p-3 rounded-lg icon-inactive" href="#">
+<span class="material-icons-outlined">settings</span>
+</a>
+<a href="#">
+<img alt="User avatar" class="w-10 h-10 rounded-full border-2 border-primary" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqOYOD5KDsvgdG5BaQkjVoWBbE5_O_ooR-_8_eDIluPbmH_Bmy90n2EYVAIcB4QFTEU_3-ees4w4HTgErfXg-eGsvsOCJqMWlTCGZ5M5Uw9Q6CIVJ-8dY8VVCg698LG8Iw_9WtTm9pPSsj57aQrHAmzq35W-Kl-BraxYGgkT5HduzxbRwbpTuQvuA9kuTJpfLGmstu0VoBMfGP7SCyid9SuyPnXYguaRwOnRpKxb6A6incxhI8a-8OieVh3sQ1dKbXpoUuQZU6yKDG"/>
+</a>
+</div>
+</aside>
+<main class="flex-1 p-8 lg:p-12 overflow-y-auto relative">
+<div class="max-w-7xl mx-auto">
+<header class="mb-12">
+<h1 class="text-4xl lg:text-5xl font-bold text-gray-800 dark:text-white">Dish Interaction Analyzer</h1>
+<p class="mt-2 text-lg text-gray-500 dark:text-gray-400">Enter an Indian dish to check for potential interactions with your medication list.</p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<div class="lg:col-span-2">
+<div class="glassmorphism p-8 rounded-lg shadow-lg space-y-8">
+<div>
+<label class="block text-sm font-medium text-gray-500 dark:text-gray-400 mb-2" for="dish-input">Input: Enter any Indian dish</label>
+<input class="w-full bg-surface-dark/50 dark:bg-surface-dark/50 border border-border-light dark:border-border-dark rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:ring-2 focus:ring-primary focus:border-primary transition duration-200" id="dish-input" name="dish-input" type="text" value="Palak Paneer"/>
+</div>
+<div>
+<h3 class="text-sm font-medium text-gray-500 dark:text-gray-400 mb-3">Detected Ingredients</h3>
+<div class="flex flex-wrap gap-3">
+<span class="bg-gray-700/50 dark:bg-gray-700/50 text-gray-300 dark:text-gray-300 text-sm font-medium px-4 py-2 rounded-full">Paneer</span>
+<span class="bg-gray-700/50 dark:bg-gray-700/50 text-gray-300 dark:text-gray-300 text-sm font-medium px-4 py-2 rounded-full">Spinach</span>
+<span class="bg-gray-700/50 dark:bg-gray-700/50 text-gray-300 dark:text-gray-300 text-sm font-medium px-4 py-2 rounded-full">Tomato</span>
+<span class="bg-gray-700/50 dark:bg-gray-700/50 text-gray-300 dark:text-gray-300 text-sm font-medium px-4 py-2 rounded-full">Garam Masala</span>
+<span class="bg-gray-700/50 dark:bg-gray-700/50 text-gray-300 dark:text-gray-300 text-sm font-medium px-4 py-2 rounded-full">Onion</span>
+<span class="bg-gray-700/50 dark:bg-gray-700/50 text-gray-300 dark:text-gray-300 text-sm font-medium px-4 py-2 rounded-full">Garlic</span>
+</div>
+</div>
+<button class="w-full bg-primary text-white font-bold py-4 rounded-lg shadow-[0_0_20px_rgba(16,185,129,0.5)] hover:bg-emerald-500 transition-all duration-300 transform hover:scale-105">
+                Analyze Interaction
+              </button>
+</div>
+</div>
+<div class="lg:col-span-1">
+<div class="glassmorphism p-6 rounded-lg shadow-lg h-full flex flex-col">
+<div class="flex items-center mb-6">
+<img alt="Priya Sharma's avatar" class="w-12 h-12 rounded-full mr-4 border-2 border-gray-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQLIvt_vvXEt1i6SyN75OuPoBjFaiCZlpHl8lARrYN5KfNGG-JeLJNQwpCtDIffxvzu15IMUMQvc4RDX8XZF0KrUFe3C1W1FpICifeS20cEpFa5T2BFaa3m3vmce4dCA9IH8TLWwUTzDZn8myYksYZYIPel3Honu0wvZqN1zGhOk5PRMqR9M1_qvWuoVMgxmwEB69TsxBjA6oF8FtDFBzXxq0nvpLaJ3elS53Au8xYJjnMo7m3bBcUzjmpzgE-B204KeOtqmmdQUAG"/>
+<div>
+<h4 class="font-semibold text-lg text-white">Priya Sharma</h4>
+<p class="text-sm text-gray-400">My Medications</p>
+</div>
+</div>
+<ul class="space-y-4 flex-grow">
+<li class="flex items-center text-gray-300">
+<span class="material-icons-outlined text-primary text-xl mr-3">medication</span>
+                  Metformin
+                </li>
+<li class="flex items-center text-gray-300">
+<span class="material-icons-outlined text-primary text-xl mr-3">medication</span>
+                  Aspirin
+                </li>
+<li class="flex items-center text-gray-300">
+<span class="material-icons-outlined text-primary text-xl mr-3">medication</span>
+                  Lisinopril
+                </li>
+<li class="flex items-center text-gray-300">
+<span class="material-icons-outlined text-primary text-xl mr-3">medication</span>
+                  Atorvastatin
+                </li>
+<li class="flex items-center text-gray-300">
+<span class="material-icons-outlined text-primary text-xl mr-3">medication</span>
+                  Amlodipine
+                </li>
+</ul>
+<button class="w-full mt-6 bg-gray-700/50 dark:bg-gray-700/50 text-gray-300 dark:text-gray-300 font-semibold py-3 px-4 rounded-lg hover:bg-gray-600/50 dark:hover:bg-gray-600/50 transition-colors duration-200 flex items-center justify-center">
+<span class="material-icons-outlined text-xl mr-2">edit</span>
+                Manage Medications
+              </button>
+</div>
+</div>
+</div>
+</div>
+<div class="fixed bottom-8 right-8 flex items-end space-x-4">
+<div class="relative">
+<div class="bg-surface-dark/80 dark:bg-surface-dark/80 backdrop-blur-sm p-4 rounded-lg rounded-br-none max-w-xs text-sm text-gray-300 shadow-2xl">
+<p>This dish has moderate risk due to dairy, which can interact with certain medications. Would you like a detailed report?</p>
+</div>
+</div>
+<button class="w-16 h-16 bg-primary rounded-full flex items-center justify-center shadow-[0_0_25px_rgba(16,185,129,0.7)] hover:scale-110 transition-transform duration-300">
+<span class="material-icons-outlined text-white text-3xl">smart_toy</span>
+</button>
+</div>
+</main>
+</div>
+
+</body></html>

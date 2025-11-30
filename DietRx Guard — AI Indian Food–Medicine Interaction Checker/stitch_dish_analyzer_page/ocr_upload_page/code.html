@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>OCR Upload Page - DietRx Guard</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#ffcc00", // Yellow accent color
+            "background-light": "#f0f2f5",
+            "background-dark": "#0a0e1a",
+          },
+          fontFamily: {
+            display: ["Poppins", "sans-serif"],
+          },
+          borderRadius: {
+            DEFAULT: "0.75rem", // 12px
+          },
+          boxShadow: {
+            'glow-green': '0 0 15px 5px rgba(29, 253, 10, 0.2)',
+            'glow-yellow': '0 0 15px 5px rgba(255, 204, 0, 0.2)',
+          }
+        },
+      },
+    };
+  </script>
+<style>
+    body {
+      background-color: #0a0e1a;}
+    .glassmorphic-card {
+      background: rgba(30, 41, 59, 0.5);backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(51, 65, 85, 0.5);}
+    .dark .glassmorphic-card {
+      background: rgba(30, 41, 59, 0.5);border: 1px solid rgba(51, 65, 85, 0.5);}
+    .light .glassmorphic-card {
+      background: rgba(255, 255, 255, 0.5);border: 1px solid rgba(226, 232, 240, 0.5);}
+    .upload-area {
+      background: rgba(29, 253, 10, 0.05);
+      border-image: linear-gradient(to right, rgba(29, 253, 10, 0.3), rgba(29, 253, 10, 0.1)) 1;
+    }
+    .light .upload-area {
+      background: rgba(22, 163, 74, 0.05);}
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-300 dark:text-slate-300">
+<div class="flex h-screen">
+<aside class="w-20 flex flex-col items-center justify-between p-4 bg-slate-100/50 dark:bg-slate-900/50 border-r border-slate-300 dark:border-slate-800">
+<div class="flex flex-col items-center space-y-8">
+<a class="p-2" href="#">
+<img alt="DietRx Guard Logo" class="w-8 h-8" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAw7GhHdkjxYPE53lgthiBa8oun1SFC96JIezLKAS1tqcCaZRSaiLZ1l8HxfDbd6tXF0z5YlZZLr9XLqirBdoSOqqXay6_ixlcg-nkcNdxo2Sy5j-T2pLxG0Pi0kth17-Sz9wf-p9qXxZpGXJk5ZqCahe2KHuVGWM7cZ5FY1Xg3P8_zcXQwahQ13UyDFct54QKYJjh_ZGaxfO0Wbix54Ci9Cql3_GqjSEvHEFASS3HwrpkIE_U3n6WiudJnI_as00o8ihpupd43MnOC"/>
+</a>
+<nav class="flex flex-col items-center space-y-4">
+<a class="p-3 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-700" href="#" title="Dashboard">
+<span class="material-icons-outlined">dashboard</span>
+</a>
+<a class="p-3 rounded-lg bg-green-500/20 text-green-400 ring-1 ring-green-500" href="#" title="Upload">
+<span class="material-icons-outlined">cloud_upload</span>
+</a>
+<a class="p-3 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-700" href="#" title="History">
+<span class="material-icons-outlined">history</span>
+</a>
+<a class="p-3 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-700" href="#" title="Profile">
+<span class="material-icons-outlined">person</span>
+</a>
+</nav>
+</div>
+<div class="flex flex-col items-center space-y-4">
+<a class="p-3 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-700" href="#" title="Settings">
+<span class="material-icons-outlined">settings</span>
+</a>
+<a class="p-3 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-700" href="#" title="Logout">
+<span class="material-icons-outlined">logout</span>
+</a>
+</div>
+</aside>
+<main class="flex-1 flex flex-col p-8 overflow-y-auto">
+<header class="flex justify-between items-center mb-8">
+<h1 class="text-2xl font-bold text-slate-800 dark:text-white">DietRx Guard</h1>
+<div class="flex items-center space-x-4">
+<button class="px-5 py-2 text-sm font-semibold rounded-lg text-slate-800 dark:text-white bg-slate-200 dark:bg-slate-800 hover:bg-slate-300 dark:hover:bg-slate-700 transition">Login</button>
+<button class="px-5 py-2 text-sm font-semibold rounded-lg bg-primary text-slate-900 hover:brightness-110 transition">Sign Up</button>
+</div>
+</header>
+<div class="flex-1 flex flex-col items-center">
+<div class="text-center max-w-2xl mx-auto mb-10">
+<h2 class="text-4xl font-bold text-slate-800 dark:text-white mb-3">Upload Your Menu or Food Photo</h2>
+<p class="text-slate-600 dark:text-slate-400">Our AI will scan the image and list the detected food items for an interaction check.</p>
+</div>
+<div class="w-full max-w-3xl p-8 mb-12 rounded-2xl upload-area border-2 border-dashed border-green-500/50 shadow-glow-green">
+<div class="flex flex-col items-center justify-center text-center space-y-6">
+<div class="w-16 h-16 rounded-full bg-green-500/10 flex items-center justify-center">
+<span class="material-icons-outlined text-green-400 text-4xl">cloud_upload</span>
+</div>
+<div class="text-white">
+<p class="font-semibold text-lg text-slate-800 dark:text-white">Drag &amp; Drop Image Here</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">or click to browse your files</p>
+</div>
+<button class="px-6 py-3 font-semibold rounded-lg bg-slate-700 text-white hover:bg-slate-600 transition duration-300">
+              Upload Menu / Food Photo
+            </button>
+</div>
+</div>
+<div class="w-full max-w-6xl grid grid-cols-1 lg:grid-cols-2 gap-8">
+<div class="glassmorphic-card p-6 rounded-2xl">
+<h3 class="text-xl font-semibold text-slate-800 dark:text-white mb-4">Preview</h3>
+<div class="bg-slate-700/50 p-4 rounded-lg">
+<img alt="A restaurant menu with green and white text on a dark green background." class="rounded-md w-full h-auto object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSoKy6MqEuY6aMcm1WiIktlhJ5QovuJrJQwwjTpMofwsNZH9iDW9aqNzCg_6yp2py-pbRwOr5zACTy2TAvt-fLtlSimJnaOqy12TB3_cJHn9v3bEfqgtvLJPH0htE_-OiJbVlhf1R4byV24nlocJ9aVo6RosMo_MCRIclXeZ5e_aitw1oSxpTjaAHVUx0gXlJjCseAiY6mJEGu-Ccic4kXLxtsYviwaQcAG-OIGOuuxVd3RoalsoyAdo8a5K5ou3r8PFH8dLVt-N5N"/>
+</div>
+</div>
+<div class="glassmorphic-card p-6 rounded-2xl">
+<h3 class="text-xl font-semibold text-slate-800 dark:text-white mb-4">Auto-Detected Dish Names</h3>
+<div class="space-y-3">
+<div class="p-4 rounded-lg bg-slate-900/50 text-slate-300 border border-slate-700">Palak Paneer</div>
+<div class="p-4 rounded-lg bg-slate-900/50 text-slate-300 border border-slate-700">Butter Chicken</div>
+<div class="p-4 rounded-lg bg-slate-900/50 text-slate-300 border border-slate-700">Garlic Naan</div>
+<div class="p-4 rounded-lg bg-slate-900/50 text-slate-300 border border-slate-700">Samosa</div>
+</div>
+<button class="mt-6 w-full py-3 font-semibold rounded-lg bg-primary text-slate-900 hover:brightness-110 transition shadow-glow-yellow">
+              Analyze Foods
+            </button>
+</div>
+</div>
+</div>
+</main>
+<div class="fixed bottom-8 right-8 flex items-end space-x-4">
+<div class="bg-slate-800 text-sm text-slate-300 px-4 py-2 rounded-lg rounded-br-none max-w-xs opacity-0 animate-pulse" id="chatbot-message">Scanning your menu now!</div>
+<button class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center text-white shadow-lg shadow-green-500/30 hover:bg-green-600 transition">
+<span class="material-icons-outlined text-4xl">smart_toy</span>
+</button>
+</div>
+<script>
+      // Simple script to show the message bubble after a delay
+      setTimeout(() => {
+        const messageBubble = document.getElementById('chatbot-message');
+        if (messageBubble) {
+          messageBubble.style.opacity = '1';
+          messageBubble.classList.remove('animate-pulse');
+        }
+      }, 1500);
+    </script>
+</div>
+
+</body></html>

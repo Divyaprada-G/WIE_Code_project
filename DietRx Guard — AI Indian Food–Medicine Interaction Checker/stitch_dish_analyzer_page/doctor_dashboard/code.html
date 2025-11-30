@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Doctor Dashboard - DietRx Guard</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#00E57F",
+                        "background-light": "#F0F2F5",
+                        "background-dark": "#0D1117",
+                    },
+                    fontFamily: {
+                        display: ["Poppins", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "1rem",
+                    },
+                },
+            },
+        };
+    </script>
+<style>
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .dark .glassmorphism {
+             background: rgba(25, 33, 46, 0.5);border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .light .glassmorphism {
+            background: rgba(255, 255, 255, 0.6);
+            border: 1px solid rgba(0, 0, 0, 0.1);
+        }
+        .active-icon {
+            background-color: #00E57F;
+            color: #0D1117;
+        }
+        .active-icon .material-icons-outlined {
+            color: #0D1117;
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-gray-800 dark:text-gray-200">
+<div class="flex h-screen">
+<aside class="w-20 flex flex-col items-center justify-between p-4 bg-white/5 dark:bg-slate-900/50 border-r border-gray-200/10 dark:border-slate-800">
+<div class="flex flex-col items-center space-y-8">
+<div class="p-2.5 bg-primary/20 rounded-lg">
+<span class="material-icons-outlined text-primary text-3xl">shield</span>
+</div>
+<nav class="flex flex-col items-center space-y-6">
+<a class="p-3 rounded-lg text-gray-500 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-slate-700 transition-colors active-icon" href="#">
+<span class="material-icons-outlined">dashboard</span>
+</a>
+<a class="p-3 rounded-lg text-gray-500 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-slate-700 transition-colors" href="#">
+<span class="material-icons-outlined">group</span>
+</a>
+<a class="p-3 rounded-lg text-gray-500 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-slate-700 transition-colors" href="#">
+<span class="material-icons-outlined">description</span>
+</a>
+</nav>
+</div>
+<div class="flex flex-col items-center space-y-6">
+<a class="p-3 rounded-lg text-gray-500 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-slate-700 transition-colors" href="#">
+<span class="material-icons-outlined">settings</span>
+</a>
+<img alt="Doctor's profile picture" class="w-10 h-10 rounded-full border-2 border-primary" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDj1hF13nnp099d4u7PUbWHOBeYCmfmYH7G3eXWVlL4eA0Fu8m7L6WaZXjYTXwGm18zXyaSgSOCqKE9lrjNTLqiRml4UM0DVP8N08jH4JZ0Xkqiv4q4Gx7Q7wsjcDTtRw1AaRl-xhwNqn-zAwcKq3qMQ_lzlzj9vC-SP9e_EMoI0-skJAhunXWjyRr7IkcMg2jVz4zpkoo8FadwJHQZexo9yHwIAFgApYEgKbN9TONhRvFYSBTLMTKop_Lpp0v02we00cthBOl211a9"/>
+<a class="p-3 rounded-lg text-gray-500 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-slate-700 transition-colors" href="#">
+<span class="material-icons-outlined">logout</span>
+</a>
+</div>
+</aside>
+<main class="flex-1 p-8 overflow-y-auto">
+<div class="max-w-7xl mx-auto">
+<header class="flex justify-between items-center mb-8">
+<div>
+<h1 class="text-3xl font-bold text-gray-900 dark:text-white">Doctor Dashboard</h1>
+<p class="text-gray-600 dark:text-gray-400 mt-1">Welcome back, Dr. Sharma. Here's an overview of patient activity.</p>
+</div>
+<button class="bg-primary text-gray-900 font-semibold py-2 px-5 rounded-lg flex items-center gap-2 hover:bg-opacity-90 transition-colors">
+<span class="material-icons-outlined">download</span>
+                        Export Report
+                    </button>
+</header>
+<div class="mb-8 p-6 rounded-lg glassmorphism">
+<table class="w-full text-left">
+<thead>
+<tr class="border-b border-gray-300/20 dark:border-slate-700">
+<th class="py-3 px-4 font-semibold text-gray-500 dark:text-gray-400">Patient Name</th>
+<th class="py-3 px-4 font-semibold text-gray-500 dark:text-gray-400">Patient ID</th>
+<th class="py-3 px-4 font-semibold text-gray-500 dark:text-gray-400">Last Scan</th>
+<th class="py-3 px-4 font-semibold text-gray-500 dark:text-gray-400">Risk Status</th>
+<th class="py-3 px-4 font-semibold text-gray-500 dark:text-gray-400">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-b border-gray-300/20 dark:border-slate-700">
+<td class="py-4 px-4 text-gray-800 dark:text-gray-200">Rohan Verma</td>
+<td class="py-4 px-4 text-gray-600 dark:text-gray-400">PID-84321</td>
+<td class="py-4 px-4 text-gray-600 dark:text-gray-400">Today, 1:15 PM</td>
+<td class="py-4 px-4">
+<span class="flex items-center gap-2 text-red-500 bg-red-500/10 px-3 py-1 rounded-full text-sm font-medium">
+<span class="h-2 w-2 rounded-full bg-red-500"></span> High
+                                    </span>
+</td>
+<td class="py-4 px-4"><a class="text-primary font-medium hover:underline" href="#">View Details</a></td>
+</tr>
+<tr class="border-b border-gray-300/20 dark:border-slate-700">
+<td class="py-4 px-4 text-gray-800 dark:text-gray-200">Priya Singh</td>
+<td class="py-4 px-4 text-gray-600 dark:text-gray-400">PID-76543</td>
+<td class="py-4 px-4 text-gray-600 dark:text-gray-400">Yesterday, 9:30 AM</td>
+<td class="py-4 px-4">
+<span class="flex items-center gap-2 text-green-500 bg-green-500/10 px-3 py-1 rounded-full text-sm font-medium">
+<span class="h-2 w-2 rounded-full bg-green-500"></span> Low
+                                    </span>
+</td>
+<td class="py-4 px-4"><a class="text-primary font-medium hover:underline" href="#">View Details</a></td>
+</tr>
+<tr>
+<td class="py-4 px-4 text-gray-800 dark:text-gray-200">Amit Patel</td>
+<td class="py-4 px-4 text-gray-600 dark:text-gray-400">PID-88765</td>
+<td class="py-4 px-4 text-gray-600 dark:text-gray-400">2 days ago</td>
+<td class="py-4 px-4">
+<span class="flex items-center gap-2 text-yellow-500 bg-yellow-500/10 px-3 py-1 rounded-full text-sm font-medium">
+<span class="h-2 w-2 rounded-full bg-yellow-500"></span> Medium
+                                    </span>
+</td>
+<td class="py-4 px-4"><a class="text-primary font-medium hover:underline" href="#">View Details</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+<div class="p-6 rounded-lg glassmorphism">
+<h2 class="text-xl font-semibold mb-4 text-gray-900 dark:text-white">Timeline of Risk Reports</h2>
+<ul class="space-y-4">
+<li class="flex items-start gap-4">
+<div class="p-2 bg-red-500/10 rounded-full">
+<span class="material-icons-outlined text-red-500">priority_high</span>
+</div>
+<div>
+<p class="font-medium text-gray-800 dark:text-gray-200">High-Risk Alert: Rohan Verma</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Today, 1:15 PM</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<div class="p-2 bg-yellow-500/10 rounded-full">
+<span class="material-icons-outlined text-yellow-500">warning_amber</span>
+</div>
+<div>
+<p class="font-medium text-gray-800 dark:text-gray-200">Medium-Risk Alert: Amit Patel</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">2 days ago</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<div class="p-2 bg-red-500/10 rounded-full">
+<span class="material-icons-outlined text-red-500">priority_high</span>
+</div>
+<div>
+<p class="font-medium text-gray-800 dark:text-gray-200">High-Risk Alert: Kavita Joshi</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">4 days ago</p>
+</div>
+</li>
+</ul>
+</div>
+<div class="flex flex-col gap-8">
+<div class="p-6 rounded-lg glassmorphism">
+<h2 class="text-xl font-semibold mb-4 text-gray-900 dark:text-white">Viewer for Past Dish Scans</h2>
+<div class="flex items-center gap-4">
+<div class="flex -space-x-8">
+<img alt="Scanned dish image of a curry" class="w-24 h-24 rounded-lg object-cover border-4 border-background-light dark:border-background-dark shadow-lg z-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQZuChMh3Com2Y6Hu_n3xhEfscqiAOGtDiQftxmPsVSuJ3TOJ-zbZrJ_q35nMtercGs9GzuhrS9Q5sZCd7q5uuGNzMRLqNeViK3-54JxPP0bUdANLD6TmlMb3RdbLd8MTuqXHexDW9AjVOsAQHoWRkGvwCPi8AnuNaGHMP4cXdNoFCOD-YRWBicFsN2sYHfiifwTftDLa1UmHUFFJaRRfbX30n9foNSqPeVDTg9Gwxsu8j8mRq4mZnCGExlPvo0j2uH1Tes-siSNQ2"/>
+<img alt="Scanned dish image of another curry" class="w-24 h-24 rounded-lg object-cover border-4 border-background-light dark:border-background-dark shadow-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqgvJRIlCObEsbcKMKtsX5PJb7ULHDF-JBm9sCgnrohDi5uCOwW1k6oZGueMYhR6Z7WRD48eAg66iZvZjvANB-Rry07eqmaSqk9WnVC355sxpqy_fP73LO-L6UC4Thb2KHXpHqYRGel4Bow2jku_qRjWGTfh2P13zJ42dMWeJaLqfrUNligdQTgqBoiRDpctWbNjIj1fi0wR3K56KK_uZrKLCr7qAbL5O-CnWweWDzeiW1tQdtErWfVnvlzOdAWL9A1XaFtmoorxQ0"/>
+</div>
+<div class="flex-1 p-4 rounded-lg bg-gray-500/10">
+<p class="text-sm text-gray-600 dark:text-gray-300">Rohan Verma's recent scan shows a potential interaction between his medication and a high-sodium dish. Consider advising a diet adjustment.</p>
+</div>
+</div>
+</div>
+<div class="p-6 rounded-lg glassmorphism flex-1 flex flex-col">
+<h2 class="text-xl font-semibold mb-4 text-gray-900 dark:text-white">Notes Panel</h2>
+<div class="relative flex-1">
+<textarea class="w-full h-full bg-transparent border-none focus:ring-0 resize-none p-0 text-gray-600 dark:text-gray-400 placeholder-gray-500 dark:placeholder-gray-500" placeholder="Add specific notes here..."></textarea>
+<div class="absolute bottom-0 right-0 p-2 bg-primary/20 rounded-full shadow-[0_0_15px_rgba(0,229,127,0.5)]">
+<span class="material-icons-outlined text-primary text-3xl">psychology</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<script>
+        // For demonstration purposes, you can toggle dark mode like this:
+        // document.documentElement.classList.toggle('dark');
+    </script>
+
+</body></html>

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Palak Paneer",
+    "ingredients": ["Spinach", "Paneer", "Cream", "Garam Masala", "Onion", "Garlic", "Ginger"],
+    "nutrients": {"vitamin_k": "High", "calcium": "High", "fat": "High"},
+    "region": "North India"
+  },
+  {
+    "name": "Butter Chicken",
+    "ingredients": ["Chicken", "Butter", "Cream", "Tomato", "Cashew", "Spices"],
+    "nutrients": {"fat": "High", "sodium": "High"},
+    "region": "North India"
+  },
+  {
+    "name": "Curd Rice",
+    "ingredients": ["Rice", "Curd", "Mustard Seeds", "Curry Leaves", "Salt"],
+    "nutrients": {"calcium": "High", "probiotics": "High"},
+    "region": "South India"
+  },
+  {
+    "name": "Dal Tadka",
+    "ingredients": ["Lentils", "Ghee", "Cumin", "Garlic", "Turmeric"],
+    "nutrients": {"protein": "High", "fiber": "High"},
+    "region": "All India"
+  },
+  {
+    "name": "Chole Bhature",
+    "ingredients": ["Chickpeas", "Maida", "Oil", "Spices"],
+    "nutrients": {"fat": "High", "carbs": "High"},
+    "region": "North India"
+  }
+]

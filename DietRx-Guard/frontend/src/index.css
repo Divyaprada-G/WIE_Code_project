@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+
+    /* Float animation from landing page */
+    @keyframes float {
+        0% {
+            transform: translateY(0px);
+        }
+
+        50% {
+            transform: translateY(-20px);
+        }
+
+        100% {
+            transform: translateY(0px);
+        }
+    }
+
+    .floating-icon {
+        animation: float 6s ease-in-out infinite;
+    }
+
+    .animate-float-delay-0 {
+        animation: float 6s ease-in-out infinite;
+        animation-delay: 0s;
+    }
+
+    .animate-float-delay-1 {
+        animation: float 6s ease-in-out infinite;
+        animation-delay: 1s;
+    }
+
+    .animate-float-delay-2 {
+        animation: float 6s ease-in-out infinite;
+        animation-delay: 2s;
+    }
+
+    .animate-float-delay-3 {
+        animation: float 6s ease-in-out infinite;
+        animation-delay: 3s;
+    }
+
+    .animate-float-delay-4 {
+        animation: float 6s ease-in-out infinite;
+        animation-delay: 4s;
+    }
+
+    /* Glassmorphism from dish analyzer */
+    .glassmorphism {
+        background: rgba(22, 27, 34, 0.6);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(48, 54, 61, 0.5);
+    }
+
+    .dark .glassmorphism {
+        background: rgba(22, 27, 34, 0.6);
+        border: 1px solid rgba(48, 54, 61, 0.5);
+    }
+
+    .light .glassmorphism {
+        background: rgba(255, 255, 255, 0.6);
+        border: 1px solid rgba(229, 231, 235, 0.5);
+    }
+
+    .icon-active {
+        background-color: #10B981;
+        color: #FFFFFF;
+    }
+
+    .icon-inactive {
+        color: #9CA3AF;
+    }
+
+    .icon-inactive:hover {
+        color: #E5E7EB;
+    }
+
+    .light .icon-inactive {
+        color: #6B7280;
+    }
+
+    .light .icon-inactive:hover {
+        color: #111827;
+    }
+
+    /* Glassmorphic card from OCR upload */
+    .glassmorphic-card {
+        background: rgba(30, 41, 59, 0.5);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(51, 65, 85, 0.5);
+    }
+
+    .dark .glassmorphic-card {
+        background: rgba(30, 41, 59, 0.5);
+        border: 1px solid rgba(51, 65, 85, 0.5);
+    }
+
+    .light .glassmorphic-card {
+        background: rgba(255, 255, 255, 0.5);
+        border: 1px solid rgba(226, 232, 240, 0.5);
+    }
+
+    .upload-area {
+        background: rgba(29, 253, 10, 0.05);
+        border-image: linear-gradient(to right, rgba(29, 253, 10, 0.3), rgba(29, 253, 10, 0.1)) 1;
+    }
+
+    .light .upload-area {
+        background: rgba(22, 163, 74, 0.05);
+    }
+
+    /* Progress animation from results page */
+    @keyframes progress-animation {
+        from {
+            stroke-dashoffset: 283;
+        }
+
+        to {
+            stroke-dashoffset: 184;
+        }
+    }
+
+    .progress-ring-circle {
+        animation: progress-animation 1.5s ease-out forwards;
+    }
+}
+
+@layer base {
+    body {
+        font-family: 'Roboto', 'Poppins', 'Sora', sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+}

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Your 7-Day Meal Plan</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#14F195",
+            "background-light": "#F0F2F5",
+            "background-dark": "#0B101B",
+          },
+          fontFamily: {
+            display: ["Sora", "sans-serif"],
+          },
+          borderRadius: {
+            DEFAULT: "1rem",
+          },
+        },
+      },
+    };
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 300,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-gray-800 dark:text-gray-200">
+<div class="flex h-screen">
+<aside class="w-20 bg-gray-100/10 dark:bg-gray-900/30 backdrop-blur-sm border-r border-gray-200/10 dark:border-gray-800/50 flex flex-col items-center py-6 justify-between">
+<div class="flex flex-col items-center space-y-8">
+<a class="text-primary" href="#">
+<span class="material-symbols-outlined text-4xl">shield</span>
+</a>
+<nav class="flex flex-col items-center space-y-6">
+<a class="text-gray-500 dark:text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-3xl">widgets</span>
+</a>
+<a class="bg-primary/20 text-primary p-3 rounded-2xl" href="#">
+<span class="material-symbols-outlined text-3xl">restaurant_menu</span>
+</a>
+<a class="text-gray-500 dark:text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-3xl">add_box</span>
+</a>
+<a class="text-gray-500 dark:text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-3xl">analytics</span>
+</a>
+<a class="text-gray-500 dark:text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-3xl">person</span>
+</a>
+</nav>
+</div>
+<div class="flex flex-col items-center space-y-8">
+<a class="text-gray-500 dark:text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-3xl">settings</span>
+</a>
+<a class="text-gray-500 dark:text-gray-400 hover:text-primary transition-colors" href="#">
+<img alt="User avatar" class="w-10 h-10 rounded-full border-2 border-transparent hover:border-primary transition-colors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWd2iI3XEXxilfnHrAfa3f2wtibXwrD1QRwLS-Pcrvod5Zy7hFIuzqDGdvO0ZkaowlkJmYXVg9Yd9Uo0taWW4KEhHtRZuHuxv6FKkRWJaKfH1VdUcF8mJQqUrjPt86MZ6QPM_ihKi6LaQ57_eSLRWhw8zHL53blQRiPRTOt2vy_o4QKkTnmmM6qUxXkL4n05dSCKJeWnQU60jpUCKug6FgY4yu6HRSehu5E6x8IrUNT0r61odRv-JvKrEG6lXZW7gvsFiG5YGXnqb7"/>
+</a>
+</div>
+</aside>
+<main class="flex-1 p-8 overflow-y-auto relative">
+<div class="flex justify-between items-start mb-8">
+<div>
+<h1 class="text-4xl font-bold text-gray-900 dark:text-white">Your 7-Day Meal Plan</h1>
+<p class="text-gray-600 dark:text-gray-400 mt-2">AI-generated plan to align with your medication schedule</p>
+</div>
+<button class="bg-primary text-gray-900 font-bold py-3 px-6 rounded-lg flex items-center gap-2 hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined">download</span>
+          Download PDF
+        </button>
+</div>
+<div class="grid grid-cols-7 gap-4">
+<div class="text-center font-semibold text-lg text-gray-800 dark:text-gray-200">Monday</div>
+<div class="text-center font-semibold text-lg text-gray-800 dark:text-gray-200">Tuesday</div>
+<div class="text-center font-semibold text-lg text-gray-800 dark:text-gray-200">Wednesday</div>
+<div class="text-center font-semibold text-lg text-gray-800 dark:text-gray-200">Thursday</div>
+<div class="text-center font-semibold text-lg text-gray-800 dark:text-gray-200">Friday</div>
+<div class="text-center font-semibold text-lg text-gray-800 dark:text-gray-200">Saturday</div>
+<div class="text-center font-semibold text-lg text-gray-800 dark:text-gray-200">Sunday</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Breakfast</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Poha</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Poha dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-8s8gVeA2QB0XAWnJncTQOxMOIVe8GztPGCjxur1Z37eKFIynPSdqZexCnkGCXq4boae9hFP90tHC2YmZar39G0ywvmeq1AVwly14azNdk6QRkBzpP_vKsrcJu8iu1nddP0ZDtolWfuo0pZ5D37RksSeHguGDzzZiAIv-9jGhwMb2eIVBI3zFs0--3V9IRf-4CYEAqyECF2PyKDqdreDtC447S5vTrtsjFcmmIeNGVKGFKclX-qpdhCNEjRq-jAzAcWbQvJIAs80S"/>
+<span>Take med 30 mins before</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Breakfast</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Idli Sambhar</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Idli Sambhar dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGR2-PuRdvPKI48F-kUEkMBTvaCq-uTF4VzHFtmc1ApIm1veB7OPQ6dL_ImNh1bBum0kZIccf2_3LPQgTAHN4gf75rH1mgbNCXmoaQr7E5-qAc8puVurE30CWUCvleANMd-xcAO_OBUGxAiB9qbrsxbixlSS_YYb4VDPB-9A9qY0XilCtnKlFBPgV42BgUFHMdm00iTKJVOwp3lXxfCnLGGvOWNIsSaGVGX-ujO48rBdrAJcExD6CUqxccKHab1iZ7g7v4aaB9K_WE"/>
+<span>Take med 30 mins before</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Breakfast</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Vegetable Upma</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Vegetable Upma dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyLgHxCBlgGshI2dy_tpyb_SV3IXgnUfpuKl5N3r6jAtr_7RSjleS2WEbS6L4O6kOm6AHd3hOhJqgBbFLIG89b6z6RgzuNO2OiEmSN61FvgwaNlaKncnYwszsg1sxUOswA1Ts0AGuOSD9Qx9_vKU5eaksHzEkHJdXjpqYc6X08pCLT_U8K7Fr3fXa5FXLVZ1tij4MTTTpqALL8-owGqPEJg2SBpZAO8QRrrASDjL9XXc-alrhIl-ot2FS99f35b9syd8giZ2Zq2oeR"/>
+<span>Take med 30 mins before</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Breakfast</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Rava Dosa</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Rava Dosa dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcXUy941PUZ8_DFt0WeyDAWrJQHAzAjwtD-yCYVL_3rWc1m7h6zXQ3KyKE23rOoms6AN6uZ5bbejT1vDC93_KIWg4mqeVlPlKnNC9uCC7aHY8UceW0kn_jpwNwvRKirCwtLW2YKpiA0t7NDWYwJITokCDilCAatWr2QZ6yFGhPuGIDzTkgnQVbU7e0MaoflivxKVsXgWgBoOsnNbhAYq3M4KUMqAWU5F1V10xDlKDpBnr8RHPMiocuq6rTAPjDzCZ_QOyzX54FGNUU"/>
+<span>Take med 30 mins before</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Breakfast</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Aloo Paratha</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Aloo Paratha dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTMY7xjNJD9AyvkoPBSU4nCENunwTvaS_BtZ2IqwIGmyoGXh8uRub_P_B7MBKGMDkv-EyhWXaH066GTwtLggIiGUUF3imw45Kc0ZjK1zFPzUd-VAg-efT655JsxEakX-V4qpHh0f9kdmL1iNpyBV0DcyZH3i68_oq3VAYDBQNB1ZmEM2WklJlTm5-XPU4jQ2OuRbMnIGn_q2-YQPnn-FTOXHZm0a8Nh3QLuIuahCReDeAHzZlAcbLjelAqcHNkRxrr7w43TIYMmsao"/>
+<span>Take med 30 mins before</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Breakfast</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Besan Cheela</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Besan Cheela dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoTdAVgE9RkCAgxHjrVWuvTKKKCcRjw_VCKrKhhFn5edWc91uVnB6wMSTZSKP3x0FaCo3PP8xtWFUze0mWyQHgCUVBFM5FuVMHcORFi1nV8croJ1Rjv99Og7pE_Ax47hCdKoWuF_-N4w0QSJEDn--I5M-hCu-pcuO8f_fDq8XLk8y-3KjJOx1SUjWzKct0stmlou-B0VzL2A74PY5keHu__DSF9PC2sgcNwNX7TeYjnqwfev2zqG4dTkCU8dtVPEsRWHoTz8q8H1EE"/>
+<span>Take med 30 mins before</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Breakfast</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Poha</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Poha dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnPZtTUfwM5vc_oDxBzy2t_lMlEHDw1XMhRPz3_1w1mwDoCm16l7f1E-hurf8VMYfPSDJ6iugkSnbffpZkljMtihBYpbAUW2WTENBuPNh1ZN_VerscHVRm6ZxcfaD9QzkIDzfkIi4nCW1IRjK1SE1q7nM2MXUVSCaqkpxMWHTpQpVSwrvESpX-qerfV841HzZkMaXuCwKN3BXTRkxdJw6tW38tC--_f2xArex-lytEfFI48Q9Tc69ARbNCpccR89LR_8w4Q4j6I2r5"/>
+<span>Take med 30 mins before</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Lunch</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Dal Tadka &amp; Rice</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Dal Tadka &amp; Rice dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDX1gFHM3MHQRbBpUK5nvJihWDyFMAVU4peHXrPoxROWL_shMEOOh9pR7IHdvepdm_dGS02JNqbCQ03V4_EgL3Jeliiq_qB9kiu6LD530EiYW8KSdmuTy45ENwRGn11eC4SuNlOhaT30MFq3mJGxMcOtpXDNi1tjsWPeDoNoy8BorqMWPqnNS372HQq2bj6VUBF7zoekFiAMyYYK_nCfthSkoLRHHnYOMudAOF1MOKbDe3UwVQxOCxJv7_SBIVjsfLVSzzb08DdW0qF"/>
+<span>Take medicine with meal</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Lunch</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Rajma &amp; Rice</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Rajma &amp; Rice dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCX1EAo2YoADvNWqa-cwHZdgcQPBPUDisBhSmnnmeONLNSt9_JL9ybtqv_8miJJTlKCljQKuVMUhIhX4CBY1181s1pm3GhdLTH0W-qG2tG5FMaZvR0gM18s9OTrTAB-QmHf4TznPof4s1y6LRCingOIevpZxDk9tDNJR5LwDHsaye8ofq0WVIfhBcTGNoh67mJKKV5gKJTV1nOSzvMG6APYDbgo7R95qiYOg0-WvK06Mbxwvc38klZcnvzwEiAQ5AoWB-s6qhtXuMo"/>
+<span>Take medicine with meal</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Lunch</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Roti &amp; Mixed Veg</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Roti &amp; Mixed Veg dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2pTyogHHyjlJE4Ltla_HKKcBhUTwDj75wUxPfWXFNmFTqq3iNW4tQvubLig4qL3ZgHKZEwRc2vgJoAxLbOg9mgZM5DrMS4zni-LULMIkJ7b3GXAIlBcLZUKPUffEFuCwLOIfurxg314CtdoiNcEf0MyG22euUXcPTkugi_MgIaENEMKVVFDj-sqVrrcB7rPPDwWHi3-hIb4LaEcMdVQRQGUI8Nr0XQZrVo2UdmOkq0YJtaVvG3bLiKyqEamvkwfGVx7IdgNgCExJU"/>
+<span>Take medicine with meal</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Lunch</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Chole &amp; Bhature</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Chole &amp; Bhature dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwjv3_Bju19rbfx3E-gIXBcJQ-TmYAgNHqJ33hZ-LzAixQZ3KxYbWMnwX-zb7mn2dYE-LMT-1q9WdyG-HwGwacc8zW8ui09-V5Wz6DIg8R5sfcTA04cIk77LhKRFpkeQwcOBeTNgfeuaMXwux4Jlfzwk_qFWtC3fAgwJk1VDsw8y-70xaZur7L4eeeUmUKTWrNTZRRtn0PwwOFvnMp-dR18jBMawQn1sKpPdaVkD2CvuTa1hnaYXY02EvN6ar3M5KJaQsDaVQAvOXM"/>
+<span>Take medicine with meal</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Lunch</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Veg Biryani</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Veg Biryani dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUkbsChpqMnAUBhAOKzX9eQXeHdoWGADUr5ZE0npcl_q_Wlg6sXLfiweNtzaJY3KmwaU_yovxZ9jKtTPs33i25Phav4rkvvWMb-kwwrfVupQi2kTH_SlOswuwtn8H-vmFnyn7gg7QK-RkToO4SWQhGBQAb_m9MvfWrFwkBhoBa-dlCMmkvEpmZ6878ldqjeDcXcCVGY7sTgEom5zbEUf9A3finPGUThp3RpIXnDUIxd6Hh4sQWlsIwAGzPWUNlOkDyQvUkBTALoJAn"/>
+<span>Take medicine with meal</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Lunch</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Kadhi Pakora</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Kadhi Pakora dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAr9ZLIKWwZEkM7ui-leKi61S68gFki-vB6BnpB5Hov8zNUdKIfVVU1q1XGW2B9EA91YsZpTU52gFLvX4LhdiGwrBJe8mOiPJ6SLoMw2xXgvZlMd-rliok0Z5qzPHGcgXTTJPLUrV8wO9ocKYWKQKB5g0c7sDHolFa15m9el4BhgUfo2oqVh8WMKqtZs0EKQ61a--esenSL0klou1xh_-3U1z9DYphpH5vV7c09_DaHmpEyVxtFXuNLlbK1RR5cbpteFa3Cw3UOpSn1"/>
+<span>Take medicine with meal</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Lunch</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Dal Tadka &amp; Rice</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Dal Tadka &amp; Rice dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSjslTyyJD6CEY8KDhQLU1Yc8Qyq0X93KUsA05PVTzqupSX8UfKlN5YGqzMVllBP63Fxe3g9B5Gx-eiee1JF_vC_iWsIcXnkwQ0cu1DRHWIRh1tYSW6z4Azl_tBRIJPdVUxB0tpxJmWc4TF2etX5ivbmIrJQF8-COSKha4pUQqVSXhuY_aPQpWsLmRvGKPwN1jz0YqrXZLzXjC0_UpYHubVnkGwKw9uCOIiSe9UU1DvDaGCY_p1KvThSN2QghoclJNArc29UoFz2ur"/>
+<span>Take medicine with meal</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Dinner</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Paneer Tikka Salad</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Paneer Tikka Salad dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4kcFrGh9jMAM70jW0U5dTyz3wCnrhu-s4fHZIOe8o8bbs2-QNJHWI8C-OP3D22BdYzzMyTVyV2VepWUJnoHKgAVQPgOD8jTBiMiwWfV_kL-BCP0pWhYNvl9Gb25kPV6u0rwPO3hguG0dZP5YW22qJzGc54l98xQy5So0TjLAVnGPQt49s0L4Ztvc9E_LSVkRzesPpbI9z2bmuHc53ZsyWLYhMPw8ptTv9h5SYQiah8YDIKDNJh4VAhpm9t-5UQcJPijbSbt3IFPrg"/>
+<span>Take med 1 hour after</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Dinner</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Vegetable Khichdi</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Vegetable Khichdi dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAj1AHej8uvJ69WFFzCTzskcpJWxR9KxwVuuOmE6p4ZEa7ZyHgGhsPY4h7qFJY6kHOMBqFFRCvHWF4Ind8EKWMLumqED-_AoHlBp47PcKCxCoD1CqVyS-myJURry8WIE951CbROVvIH2N1r_e04FoVimrLEdBxqYq2WHIUrpu55eHz-KqWDsYcfSFn5OzjHH2Q1OPS0HfXFm0tliOZJUl-OfalehY2gE89i0Uy5piO1kS7S4p_KP-GNUFL9cbeKW9jf8fk6WsO232l7"/>
+<span>Take med 1 hour after</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Dinner</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Tomato Soup</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Tomato Soup dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7ZMBqidazyGprHUqdr9WoxEPWidG2U4hJQzvzZN9wE3rOlU5dkrn_EnqFUeXaxiXymSVDlj-rkvKPxtNNwcW66ckxegX0Aob8w3CqnNz-zyTEp3PcDKbt0A2p9HP6axAeMKJofKMPmDeKR2ti_G-LLHnkX74lhNEMnowMZ9IsW8hwr3nOf3zMV6XYxjk_R8gL6zD0ivgfpaJX5WF5gC4CKdkgvRxNW-Los6YWdv4C9wy0tgms_BlliuOQ3PsfsIQZt6HqbQ5zpZrF"/>
+<span>Take med 1 hour after</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Dinner</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Palak Paneer</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Palak Paneer dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoDHMt5ZZcDIUJaR4bq5uoZWVSflGoeLymmLB5PDwRlPbBdO3YbmZH4DWgegVIiXaCUFnOXSiy4anXJVAl0j3xwUqT0FwCA3Ml8vwM7mwY3Kqlid6Ys1ymUt0TPKYtUFSq1F--RvI7VgtYBIQBD9ieTNAvor7i2mBd7GDBF_SSkULCRUMf054-gtTOxyTy80Dh5utY53Kn3Q08hxQQBr5GSqYBYk0FrgMEmSZuLDCLHqraQQrBnqqiTHuqO66iveJWXcmGVtrjy_bG"/>
+<span>Take med 1 hour after</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Dinner</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Baingan Bharta</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Baingan Bharta dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBd51FSOiGI1FNCE9aOEi6a5DmlJvDoCP04S4ZJAr28TLK0Jelw-sFLcPm0ZWF3Be4tux9nG6KFL0Bn4ZxXC7RSih52p2Em2prtmAUejw2fjr7uyDnMQSXsWfo4CP_ocu9P4mJU-EZaul4CdMgOJiV5f9-7qmVPvh2P7wPXAtF8OjQj0UyCKIIiYiQ7d0umbchxishU3OsfMDtxOvC8GSUA5R74LQmTjUfwjJEuWW0R91P8E_Bgg-O20bgqbs7pjwi5UyUj0bq2nM52"/>
+<span>Take med 1 hour after</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Dinner</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Bhindi Masala</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Bhindi Masala dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwoVPNCwMSZEqi6khZoN08OqzLsWjETAWIrY0oB3D3601Bu5_7qzITQcYf6dZJyyiiqxwdSjozRp6BpG0ftFlOm-cK3S5Gzg6bq_ua2R0oJKhmwbaaQocB4jkv94R8khF0gGvE-kuLad9-tmy4K4fXMlJuRC-f7vLPzUuXYEWgIx8tAJuFWr4ALzOWmXOuCZ-LPpmFrhfkPMg1w0NX8-l0u2urDwPks1WxwB-ezLRP-9Y91JCYlxoLJ5Op-YwPZdghg1F7hlBVsLCC"/>
+<span>Take med 1 hour after</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Dinner</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Tikka Salad</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Tikka Salad dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZaPT-XAQx28IH5umPDtdPn1pSP8ei7DXB8rDtmJm8RvduBbgBmMq-UuI0caftH9xFYOlphsM6MjEteaUhQ90afsPVYx3OebpH45fUb4O8O0Ogmdvjx5n3F6-56oIARi8XDaKNsKrY6mfwqYl_EjZdmEVMnci1wDeVGnwOlC4VLJptf-2s6cfSZmEUlHWwYNenz9fJe_3gvHeduNvhdEkMfIklTv9Xr65SLRXi5KHvXpYXntA8Bnao1W46cZo1dTMuZLiJQ8CUXi5B"/>
+<span>Take med 1 hour after</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Snacks</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Sprouts Salad</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Sprouts Salad dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbgm1qhiyK3x3MFdzW7undCRk444iChvkfXZPu7RNS6ecqqArcnZ7dSburWO-Cxh73v1nBipvt-G_kogM4-zdOLdYrllLj_Vzv8C5hLciiuKByJEd05cm4eAKPNozYMtRx4f8s9FHJdSVNXq7F44fdGJiPrkE-zQh4A-kxxG1EnEJ-t_ccEb1jPnbowHYKqj0WO-cwK5XZ7LHgUrJNW_wdvqCWmPrVQRB__ny3dCp8W_sosGU2kVXreEXUsIPB-UeFsgj07DI6PfUd"/>
+<span>No medication conflict</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Snacks</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Mixed Fruit Bowl</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Mixed Fruit Bowl dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpyAiJ8liRcxmrZVaUaTEWiMdvfcUae3jg8obMOHj4oDTQOLYEOKLvkpVn2F5lvnjc6VLax407Wi95wq74-ipmxcECF3GunjARiUrKNiu-JVWhcHCuCNKw25ALdxarpEj7hu20BVTtwAlmtmaW7im98FaCFpNGvUQ42PbtEamUQpn9BTDb4n2R_E-nVVmhe1THn6ONe045GElq-4gTZmdvJfPkzjaCtOLjskUchgCy6NS6DmaZVdm_tB6cEPktK-0fwkzrGK3EL123"/>
+<span>No medication conflict</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Snacks</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Yogurt with Nuts</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Yogurt with Nuts dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYjkXtk_TtTbGunP0nAGNQ7lK9aXf1oVhgJHYxCzKnslVphqqvE8tNY8UmonunFx2WTIVwuHg_hEMJBP98Vo51p-u7E4G9e-4A5gUG8g0VXvNCfe-_tgBHOfVAe1n-S63nzOtOoisNYh6Cho-IufteEHP3KUbKzrpbiWxv33ZiV5kPVl_RPNJgQZ_sOFgGAePiTb5YzADZwEt4kljK2ogJSi5rSnPCBaethBdYBUOJAfPTM_2AEeNqHV9eLOG3KFXmR0xg63Jv-PmX"/>
+<span>No medication conflict</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Snacks</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Roasted Chana</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Roasted Chana dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtqb5HXHrzAdl-FxMe6YbXnOLHmOtnm_1c6KnkSsyzDJ2WeEggIXLTkDEifbBwPaen1xcOia69ATYSPkWUmazo_ccfKxkUBoTXbMNqiTcZ2h6PDreuhddenC-K-M2aa4Qu_tiOfXjRfsywPnkBBvDfR9iPo7wl2xGPhP6vj1JNO0xehk9lDGbB4Y4CobUz5dtVb65KDVcq6-_O_8MWqYm9eYhXDHf-5-QBnZYxAGAX84PIrMXR_04-6XCt4AfM-r060l0JsJtVm6LV"/>
+<span>No medication conflict</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Snacks</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Salad</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Salad dish" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjZn3knFN5gJ_yGsfxnXv1POrMQ6HXaRUo0qjNBNld2jQagQjliNIhawCJ52UsvJMj5TdTnrN_6Uq3e1gUn6meun-bn9d9nNQDNi9Ol6BuZbggM4Qet6jrLdNHwOqtpSvhU2RRx5DWB9fDsgLtV_-fDx0UmBWdh_WJ6jUI8aHEUuoUAhtHWz5Ex41hwJtipyZNnwAopTDjvz-FvDvSjTG5xwg8uvsZo5eDox1UCeTQed-RDO2n6nt1cLQAeVnoi23u_MeP_-Dd_sfn"/>
+<span>No medication conflict</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800 relative">
+<p class="text-xs text-gray-500 dark:text-gray-400">AI Assistant</p>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-gray-200 dark:bg-gray-800 p-3 rounded-full text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined">add</span>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-900/70 p-4 rounded-xl space-y-2 border border-gray-200 dark:border-gray-800">
+<p class="text-xs text-gray-500 dark:text-gray-400">Snacks</p>
+<h3 class="font-semibold text-gray-900 dark:text-white">Fruit</h3>
+<div class="flex items-center gap-2 text-xs text-gray-600 dark:text-gray-300">
+<img alt="Fruit bowl" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqsVCpQw8cQzmF9QOX5mj82n0zYSgvLomws2xHHNHotFsDxVSiaT_7uWnZ7X0r2NIB_mySoj4DQO77kvOO67tbzXe56HhpZRy_8Sh5fvMhl68PTgdDaOUnncsFSBrTIz3rAs7kCr2nrqSUB7eNToOFVa9WtsMo21RLUc1P6XjapYMWe129G_ScKm07goQlSkl3YLedheTgPYu-gd4idR7aRq1SPCYk0ncwfxFW_FDlaX-tF7tB5N0mPGlfk317_vbZJlRc_Pd6m51j"/>
+<span>No medication conflict</span>
+</div>
+</div>
+</div>
+<div class="fixed bottom-8 right-8 flex items-end gap-4">
+<div class="bg-gray-700/80 dark:bg-gray-900/80 backdrop-blur-md p-4 rounded-lg rounded-br-none max-w-xs text-white text-sm shadow-2xl">
+          Note: Turmeric in your Dal Tadka can interact with your medication. The dosage has been adjusted accordingly.
+        </div>
+<button class="bg-primary p-4 rounded-full shadow-lg shadow-primary/30 text-gray-900 hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-4xl">smart_toy</span>
+</button>
+</div>
+</main>
+</div>
+
+</body></html>

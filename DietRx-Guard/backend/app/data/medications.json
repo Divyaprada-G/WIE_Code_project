@@ -1,0 +1,71 @@
+[
+    {
+        "name": "Warfarin",
+        "class": "Anticoagulant",
+        "interactions": [
+            {
+                "food": "Spinach",
+                "severity": "High",
+                "mechanism": "Vitamin K antagonism"
+            },
+            {
+                "food": "Broccoli",
+                "severity": "High",
+                "mechanism": "Vitamin K antagonism"
+            },
+            {
+                "food": "Green Tea",
+                "severity": "Moderate",
+                "mechanism": "Vitamin K antagonism"
+            }
+        ]
+    },
+    {
+        "name": "Metformin",
+        "class": "Antidiabetic",
+        "interactions": [
+            {
+                "food": "High Fiber",
+                "severity": "Moderate",
+                "mechanism": "Reduced absorption"
+            },
+            {
+                "food": "Alcohol",
+                "severity": "Severe",
+                "mechanism": "Lactic acidosis risk"
+            }
+        ]
+    },
+    {
+        "name": "Atorvastatin",
+        "class": "Statin",
+        "interactions": [
+            {
+                "food": "Grapefruit",
+                "severity": "High",
+                "mechanism": "CYP3A4 inhibition"
+            },
+            {
+                "food": "Pomelo",
+                "severity": "High",
+                "mechanism": "CYP3A4 inhibition"
+            }
+        ]
+    },
+    {
+        "name": "Ciprofloxacin",
+        "class": "Antibiotic",
+        "interactions": [
+            {
+                "food": "Curd",
+                "severity": "Moderate",
+                "mechanism": "Calcium binding"
+            },
+            {
+                "food": "Milk",
+                "severity": "Moderate",
+                "mechanism": "Calcium binding"
+            }
+        ]
+    }
+]
